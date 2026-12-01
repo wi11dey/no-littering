@@ -220,6 +220,8 @@ This variable has to be set before `no-littering' is loaded.")
 
     (setq abm-file                         (var "autobookmarks.el"))
     (setq ac-comphist-file                 (var "ac-comphist.el"))
+    (setq agent-shell-dot-subdir-function
+          (apply-partially #'file-name-concat (var "agent-shell/")))
     (setq amx-save-file                    (var "amx-save.el"))
     (setq anaconda-mode-installation-directory (var "anaconda-mode/"))
     (setq annotate-file                    (var "annotations.el"))
